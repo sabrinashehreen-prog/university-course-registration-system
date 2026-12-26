@@ -1,0 +1,10 @@
+# Local MySQL dumps / backups — never commit
+*.dump
+*_backup.sql
+university_registration_backup.sql
+.DS_Store
+
+
+
+
+
